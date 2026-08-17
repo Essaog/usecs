@@ -1,0 +1,302 @@
+
+
+
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 200px;
+
+}
+
+
+#essa {
+    display: flex;
+    gap: 30px;
+    list-style-type: none;
+    color: darkblue;
+
+}
+
+#bortel {
+    background-color: #214156;
+    align-items: center;
+    padding: 100px 200px;
+   
+    height: 400px;
+    display: flex;
+    gap: 50px;
+}
+
+#sana-text {
+    width: 550px;
+    color: white;
+}
+
+#estatata {
+    font-size: 50px;
+    
+
+}
+
+#essasiuuuu {
+
+    border-radius: 50%;
+
+
+
+}
+
+
+#ankaramessi {
+    font-family: 20px;
+    line-height: 22px;
+
+
+}
+
+
+
+
+
+.Campus-essa{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    
+}
+ #CAMPUSES  {
+    text-align: center;
+    color: #1D4559;
+    padding: 60px 20px;
+    
+   
+    
+   
+   
+}
+
+.card  {
+  width: 250px;
+    background: #eef8ff; 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px ;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+     height: 300px;
+}
+
+.card:hover {
+    transform: scale(1.1);
+    transition: all 0.3s ease-in ;
+}
+.card img {
+    width: 100%;
+    height: 170px;
+    object-fit: cover;
+}
+
+.card button {
+    margin-bottom: 20px;
+    padding: 10px 20px;
+    background: #005b8f;
+    color: white;
+    border: none;
+    
+    border-radius: 4px;
+    
+}
+
+
+
+
+
+    
+
+
+#sonne{
+    width:90%;
+    max-width:1200px;
+    margin:80px auto;
+    display:flex;
+    align-items:center;
+    gap:50px;
+    
+    background-color: #FFFFFF;
+    font-family:Arial, sans-serif;
+    
+}
+
+#sonne-image{
+    flex:1;
+}
+
+#sonne-image img{
+    width:100%;
+    border-radius:5px;
+}
+
+#sonne-content{
+   background-color: #FFFFFF;
+}
+
+#sonne-content h1{
+    font-size:50px;
+    color:#163b5d;
+    margin-bottom:20px;
+}
+
+#sonne-content p{
+    font-size:18px;
+    line-height:1.8;
+    color:#444;
+    margin-bottom:30px;
+     background-color: #FFFFFF;
+}
+
+.wet{
+    display:inline-block;
+    padding:14px 30px;
+    background:#0b5e8d;
+    color:white;
+    text-decoration:none;
+    border-radius:4px;
+}
+
+.wet:hover{
+    background:#084c72;
+}
+
+
+
+
+
+
+
+
+
+
+.stars{
+    width:100%;
+    padding:60px 8%;
+    text-align:center;
+    
+     margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+#essa-essa {
+   text-align: center;
+    margin-top: 20px;
+    margin-bottom: 20px;
+     background:#eaf3ff;
+     
+}
+
+
+.card-og{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+     gap: 10px;
+    
+}
+
+#Essa{
+    width:330px;
+    background:#f8fbff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+    transition:.3s;
+    
+}
+#Adil{
+    width:330px;
+    background:#f8fbff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+    transition:.3s;
+    
+}
+#Sara-Essa{
+    width:330px;
+    background:#f8fbff;
+    border-radius:20px;
+    padding:25px;
+    box-shadow:0 4px 15px rgba(0,0,0,.2);
+    transition:.3s;
+   
+
+}
+#Sara-Essa:hover{
+    
+    background-color:#EBEBEB ;
+    
+}
+#Adil:hover{
+    background-color:#EBEBEB ;
+}
+#Essa:hover{
+    background-color:#EBEBEB ;
+}
+
+
+
+.card-og img{
+    width:100px;
+    height:150px;
+    object-fit:cover;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.card-og h3{
+    color:#0d4d8b;
+    font-size:30px;
+    margin-bottom:15px;
+}
+
+.card-og p{
+    color:#666;
+    font-size:18px;
+    line-height:1.7;
+}
+
+footer{
+    background-color: #001c38;
+    padding: 60px 200px;
+    color: white;
+    
+}
+
+#footer-parts{
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.footer-parts{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer-parts p {
+    font-size: 16px;
+}
+
+
+.footer-parts p span {
+    color: #bdc3ca;
+    margin-left: 10px;
+}
